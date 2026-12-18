@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lareb's Den — Luxury Salon &amp; Studio, Karachi</title>
+    <meta
+      name="description"
+      content="Minimalist luxury salon sales, booking, inventory, and client management web app for Lareb's Den in Clifton, Karachi."
+    />
+    <meta property="og:title" content="Lareb's Den — Luxury Salon &amp; Studio, Karachi" />
+    <meta
+      property="og:description"
+      content="Minimalist luxury salon sales, booking, inventory, and client management web app for Lareb's Den in Clifton, Karachi."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#FAF9F6] text-[#1E1E1E] antialiased">
+    <div id="root"></div>
+
+    <!-- Hidden static HTML forms so Netlify Forms detects SPA submissions at deploy time -->
+    <form name="booking-inquiry" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="bot-field" />
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="email" name="email" />
+      <input type="text" name="service" />
+      <input type="text" name="preferredDate" />
+      <textarea name="notes"></textarea>
+    </form>
+
+    <form name="newsletter" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="bot-field" />
+      <input type="email" name="email" />
+    </form>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

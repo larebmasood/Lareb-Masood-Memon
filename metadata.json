@@ -1,0 +1,6 @@
+{
+  "name": "Lareb's Den",
+  "description": "Minimalist luxury salon sales, booking, inventory, and client management web app for Lareb's Den in Clifton, Karachi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
